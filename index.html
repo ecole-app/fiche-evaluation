@@ -1,7 +1,13 @@
 <!doctype html>
 <html lang="fr"><head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,viewport-fit=cover">
+<script>
+/* Téléphone en « site pour ordinateur » : la page se met en 980 px de large (texte minuscule, grosses marges).
+   On l'agrandit pour retrouver la mise en page téléphone. Jamais sur un vrai ordinateur (écran > 600 px). */
+(function(){try{var sw=Math.min(screen.width,screen.height),iw=window.innerWidth;
+if(sw>0&&sw<=600&&iw>=800)document.documentElement.style.zoom=(iw/sw).toFixed(3);}catch(e){}})();
+</script>
 <meta name="theme-color" content="#16233F">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
